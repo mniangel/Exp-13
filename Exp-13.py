@@ -1,0 +1,1 @@
+print("This file can be converted to executable using pyinstaller")
